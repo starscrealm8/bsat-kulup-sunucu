@@ -1,0 +1,2 @@
+*/5 * * * * /home/starscrealm8/kulup-sunucu/duyuru.sh
+-rwxr-xr-x 1 starscrealm8 starscrealm8 540 Dec 19 18:45 duyuru.sh
